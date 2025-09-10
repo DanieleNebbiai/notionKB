@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Notion Summary Generator",
+  "version": "1.1",
+  "description": "Generate summaries and guides from Notion database entries using OpenAI",
+  "permissions": ["storage", "activeTab", "scripting", "alarms"],
+  "host_permissions": ["https://api.notion.com/*", "https://api.openai.com/*"],
+  "action": {
+    "default_title": "Notion Summary Generator"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

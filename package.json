@@ -1,0 +1,28 @@
+{
+  "name": "notion-summary-generator",
+  "version": "1.0.0",
+  "description": "A Chrome extension that analyzes Notion database entries and creates structured guides using OpenAI",
+  "main": "background.js",
+  "scripts": {
+    "build": "echo 'No build process needed for Chrome extension'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "notion",
+    "openai",
+    "ai",
+    "content-analysis",
+    "database"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/notion-summary-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/notion-summary-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/notion-summary-generator#readme"
+}
